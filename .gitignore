@@ -1,0 +1,4 @@
+.DS_Store
+# Raw ticket exports may contain PII/credentials; keep them out of Git
+tickets/raw/
+*.env
